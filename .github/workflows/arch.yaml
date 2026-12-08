@@ -12,3 +12,9 @@ permissions: read-all
 jobs:
   arch:
     uses: pedrobtz/r-actions/.github/workflows/arch.yml@v1
+    with:
+      # r-actions' default install command, plus the pedrobtz r-universe:
+      # zuarrow, a hard dependency, is not on CRAN yet. Drop this override
+      # once it is.
+      install-dependencies: >-
+        Rscript -e 'd <- read.dcf("DESCRIPTION"); dep <- function(fields) { f <- intersect(fields, colnames(d)); x <- trimws(sub("[(].*", "", unlist(strsplit(d[1, f], ",")))); unique(setdiff(x[nzchar(x)], "R")) }; want <- dep(c("Depends", "Imports", "LinkingTo", "Suggests")); need <- setdiff(want, rownames(installed.packages())); cat("dependencies:", want, "\nto install:", need, "\n"); if (length(need)) install.packages(need, repos = c("https://pedrobtz.r-universe.dev", "https://cloud.r-project.org")); miss <- setdiff(want, rownames(installed.packages())); if (length(miss)) message("not installed: ", paste(miss, collapse = ", ")); hard <- intersect(miss, dep(c("Depends", "Imports", "LinkingTo"))); if (length(hard)) stop("hard dependencies did not install: ", paste(hard, collapse = ", "))'
