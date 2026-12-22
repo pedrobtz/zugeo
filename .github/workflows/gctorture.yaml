@@ -5,7 +5,7 @@ on:
   schedule:
     # Daily while the package is in active development; weekly (for example
     # "17 3 * * 1") once it is released and changes slow down.
-    - cron: "33 2 * * 0"
+    - cron: "33 2 * * *"
   workflow_dispatch:
 
 name: gctorture
