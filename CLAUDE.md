@@ -226,6 +226,14 @@ on pull requests and an hour weekly; `arch.yaml` runs the 32-bit and
 musl builds weekly. Stages 2, 3 and 6 are `full`,
 with the closing three.
 
+Main is checked weekly: `R-CMD-check.yaml`, `coverage.yaml`, `arch.yaml`,
+`fuzz.yaml`, `gctorture.yaml`, `native-checks.yaml`, `vendor-upstream.yaml`,
+`vendor.yaml` run on Sundays between 02:13 and 02:48 UTC, five minutes
+apart, in the package's own slot of the portfolio's weekend window. The
+`schedule:` triggers were removed on 2026-11-15, while the repository was
+private and Actions minutes were metered, and restored on 2026-12-22 now
+that it is public.
+
 ## Vendored native code
 
 `geoarrow-c` at commit `b3db89f` (0.2.0-SNAPSHOT, Apache-2.0), bundled
