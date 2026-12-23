@@ -24,7 +24,7 @@ with one sub-issue per stage;
 | 8 | [Documentation and benchmarks](#stage-8--documentation-and-benchmarks) | quick | [#10](https://github.com/pedrobtz/zugeo/issues/10) | [#24](https://github.com/pedrobtz/zugeo/pull/24) | 2026-11-07 |
 | 9 | [Full CI](#stage-9--full-ci) | full | [#11](https://github.com/pedrobtz/zugeo/issues/11) | [#25](https://github.com/pedrobtz/zugeo/pull/25), [#27](https://github.com/pedrobtz/zugeo/pull/27) | 2026-11-07 |
 | 10 | [v0.1.0 readiness](#stage-10--v010-readiness) | full | [#12](https://github.com/pedrobtz/zugeo/issues/12) | [#26](https://github.com/pedrobtz/zugeo/pull/26) | |
-| 11 | [Review](#stage-11--review) | full | [#13](https://github.com/pedrobtz/zugeo/issues/13) | | |
+| 11 | [Review](#stage-11--review) | full | [#13](https://github.com/pedrobtz/zugeo/issues/13) | [#118](https://github.com/pedrobtz/zugeo/pull/118) | |
 <!-- markdownlint-enable MD013 -->
 
 ## Stage 0 — Package identity and vendored C

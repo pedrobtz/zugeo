@@ -4,9 +4,9 @@
 \name{zugeo-package}
 \alias{zugeo}
 \alias{zugeo-package}
-\title{zugeo: 'GeoArrow' Geometry Columns, Exact or an Error}
+\title{zugeo: GeoArrow Geometry Columns, Exact or an Error}
 \description{
-Makes 'GeoArrow' geometry columns first-class 'R' vectors. Points, lines and polygons stay in 'Apache Arrow' memory with their coordinate reference system and edge type, move between the native, well-known binary and well-known text encodings exactly or raise an error, and get bounding boxes, spatial sorting and packed spatial indexes computed over the coordinate buffers. With the 'qio' package it reads, writes and validates 'GeoParquet'. The bundled 'geoarrow-c' library (\url{https://github.com/geoarrow/geoarrow-c}) needs no system library. The format is specified at \url{https://geoarrow.org/}.
+Makes GeoArrow geometry columns first-class 'R' vectors. Points, lines and polygons stay in 'Apache Arrow' memory with their coordinate reference system and edge type, move between the native, well-known binary and well-known text encodings exactly or raise an error, and get bounding boxes, spatial sorting and packed spatial indexes computed over the coordinate buffers. With the 'qio' package it reads, writes and validates GeoParquet. The bundled 'geoarrow-c' library \url{https://github.com/geoarrow/geoarrow-c} needs no system library. It follows GeoArrow Contributors (2025) "GeoArrow 0.2.0" \url{https://geoarrow.org/}.
 }
 \seealso{
 Useful links:

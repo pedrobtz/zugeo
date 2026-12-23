@@ -18,7 +18,8 @@ permissions:
   contents: read
 
 # Pull requests and pushes run the wide quick-step under a 10-minute budget;
-# past it the check fails. The schedule and a manual dispatch run step 20,
+# past it the check fails. The schedule and a manual dispatch run step 100
+# (r-actions v1.49.0's default),
 # the sensitive setting, which can take hours: dispatch it on a branch with
 # `gh workflow run gctorture.yaml --ref <branch>` before a release, or before
 # merging a change to PROTECTs or finalizers.
