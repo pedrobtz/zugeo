@@ -16,3 +16,4 @@
 ^tools$
 ^tests/testthat/(test|helper)-ci-.*\.R$
 ^README\.Rmd$
+^\.superpowers$
