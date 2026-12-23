@@ -235,7 +235,7 @@ Reading, writing, inspecting and validating, with the qio package.
   : Versions zugeo is built from
 - [`zugeo`](https://pedrobtz.github.io/zugeo/reference/zugeo-package.md)
   [`zugeo-package`](https://pedrobtz.github.io/zugeo/reference/zugeo-package.md)
-  : zugeo: 'GeoArrow' Geometry Columns, Exact or an Error
+  : zugeo: GeoArrow Geometry Columns, Exact or an Error
 
 # Articles
 
